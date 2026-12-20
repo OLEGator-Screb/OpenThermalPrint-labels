@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T07:50:41Z",
+  "generatedAt": "2026-12-20T08:38:25Z",
   "items": [
     {
       "id": "cafe_cup",
@@ -11,7 +11,8 @@
       "minAppVersion": "1.0.2",
       "size": 849,
       "sha256": "230e74724d5525315ff84509ee14efd0689e11288bc900da37792507da09ce13",
-      "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json"
+      "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json",
+      "preview": "labels/cafe_cup/preview.png"
     },
     {
       "id": "price_tag_199",
@@ -22,7 +23,8 @@
       "minAppVersion": "1.0.2",
       "size": 615,
       "sha256": "59fa9f595658a28ae3069aa0553e774020908b2ba37793017434d867e28ed53d",
-      "url": "labels/price_tag_199/price_tag_199-1.0.0.otptemplate.json"
+      "url": "labels/price_tag_199/price_tag_199-1.0.0.otptemplate.json",
+      "preview": "labels/price_tag_199/preview.png"
     }
   ]
 }

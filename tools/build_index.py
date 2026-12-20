@@ -64,19 +64,21 @@ def collect() -> list[dict]:
         if not name:
             sys.exit(f"{template_file}: template name is empty")
         data = template_file.read_bytes()
-        items.append(
-            {
-                "id": entry_id,
-                "name": name,
-                "version": str(meta["version"]),
-                "author": str(meta.get("author", "")),
-                "description": str(meta["description"]).strip(),
-                "minAppVersion": str(meta.get("minAppVersion", "1.0.0")),
-                "size": len(data),
-                "sha256": hashlib.sha256(data).hexdigest(),
-                "url": template_file.relative_to(ROOT).as_posix(),
-            }
-        )
+        item = {
+            "id": entry_id,
+            "name": name,
+            "version": str(meta["version"]),
+            "author": str(meta.get("author", "")),
+            "description": str(meta["description"]).strip(),
+            "minAppVersion": str(meta.get("minAppVersion", "1.0.0")),
+            "size": len(data),
+            "sha256": hashlib.sha256(data).hexdigest(),
+            "url": template_file.relative_to(ROOT).as_posix(),
+        }
+        preview_file = entry_dir / "preview.png"
+        if preview_file.is_file():
+            item["preview"] = preview_file.relative_to(ROOT).as_posix()
+        items.append(item)
     return sorted(items, key=lambda item: item["id"])
 
 

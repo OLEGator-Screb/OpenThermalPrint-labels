@@ -34,7 +34,8 @@ to the template is published as `preview`.
 
 The easiest way is the
 [Submit a label](https://github.com/OLEGator-Screb/OpenThermalPrint-labels/issues/new?template=submit-label.yml)
-issue form. Fill in the metadata, paste or attach the exported `*.otptemplate.json`, and
+issue form, also linked from the **Propose a label** button on the **Labels** tab in the
+app. Fill in the metadata, paste or attach the exported `*.otptemplate.json`, and
 drop in a preview image. A maintainer reviews the issue and publishes the label through a
 pull request.
 
@@ -78,8 +79,14 @@ template. No code is executed.
 python3 -m http.server 8001 --bind 0.0.0.0
 ```
 
-Debug builds default to `http://10.0.2.2:8001/` for labels. The URL is editable in the
-app: **Labels tab → gear icon → Labels repository URL**.
+The app uses this repository's raw GitHub URL as its default label catalog source:
+`https://raw.githubusercontent.com/OLEGator-Screb/OpenThermalPrint-labels/main/`.
+Both debug and release builds can combine several label sources, edited in
+**Settings → Catalog sources → Labels catalog sources**. To test local changes, add
+`http://10.0.2.2:8001/` (Android emulator → host) or `http://127.0.0.1:8001/` with
+`adb reverse tcp:8001 tcp:8001` as an additional source. Debug builds allow cleartext
+HTTP; release builds require HTTPS. Sources are merged in order, so the first source wins
+duplicate label ids.
 
 ## Index format (schema 1)
 

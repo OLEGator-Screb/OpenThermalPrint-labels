@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Label format and manual pull request
+    url: https://github.com/OLEGator-Screb/OpenThermalPrint-labels#adding-or-updating-a-template
+    about: Read the template and meta.json format if you prefer to open a pull request directly.

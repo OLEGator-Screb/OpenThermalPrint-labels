@@ -32,9 +32,15 @@ to the template is published as `preview`.
 
 ## Adding or updating a template
 
-Anyone can contribute a label through a pull request on
-[GitHub](https://github.com/OLEGator-Screb/OpenThermalPrint-labels). No app release is
-needed: merged entries reach the app through **Labels → Refresh catalog**.
+The easiest way is the
+[Submit a label](https://github.com/OLEGator-Screb/OpenThermalPrint-labels/issues/new?template=submit-label.yml)
+issue form. Fill in the metadata, paste or attach the exported `*.otptemplate.json`, and
+drop in a preview image. A maintainer reviews the issue and publishes the label through a
+pull request.
+
+Prefer to open the pull request yourself? Anyone can contribute a label through a pull
+request on [GitHub](https://github.com/OLEGator-Screb/OpenThermalPrint-labels). No app
+release is needed: merged entries reach the app through **Labels → Refresh catalog**.
 
 1. Fork this repository and create `labels/<id>/`.
 2. Export a design from the app (**Templates → Export**) or write the

@@ -1,0 +1,108 @@
+name: Submit a label
+description: Propose a new label template for the OpenThermalPrint labels catalog
+title: "[Label] "
+labels:
+  - label-submission
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing a label! This form opens a structured issue with everything needed for review. A maintainer will check it and add the label to the catalog through a pull request.
+  - type: input
+    id: label_id
+    attributes:
+      label: Label ID
+      description: Short lowercase ASCII identifier using letters, digits and underscores. It must be unique in the catalog.
+      placeholder: my_label
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Display name
+      description: Name shown on the catalog card. It comes from the template file.
+      placeholder: Cup label · Latte
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Description
+      description: One or two sentences about what the label is for and which paper width it fits.
+      placeholder: Takeaway cup label with drink name and order line. Fits 384-dot (48 mm) paper.
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author
+      description: Name or GitHub nickname to credit in the catalog.
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      description: Existing categories are Drinks and Retail. You can propose a new category.
+      placeholder: Drinks
+    validations:
+      required: true
+  - type: dropdown
+    id: shape
+    attributes:
+      label: Shape
+      options:
+        - Landscape
+        - Portrait
+        - Square
+        - Derive from dimensions
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Size in dots
+      description: Width × height of the label in printer dots, for example 384 × 224.
+      placeholder: 384 × 224
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Comma-separated search keywords, for example coffee, cafe, cup.
+      placeholder: coffee, cafe, cup
+    validations:
+      required: false
+  - type: input
+    id: min_app_version
+    attributes:
+      label: Minimum app version
+      description: Leave as 1.0.2 unless the label needs a newer app feature.
+      placeholder: 1.0.2
+    validations:
+      required: false
+  - type: textarea
+    id: template
+    attributes:
+      label: Template JSON
+      description: Paste the contents of the exported *.otptemplate.json file. If it is large, drag the exported file into this field as an attachment instead.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: preview
+    attributes:
+      label: Preview image
+      description: Drag and drop a PNG preview of the label here. It should show the label on a white background.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I created this design or have permission to share it in the OpenThermalPrint labels catalog.
+          required: true
+        - label: This is a data-only label template (text, QR, barcode, image and font blocks) with no executable code.
+          required: true

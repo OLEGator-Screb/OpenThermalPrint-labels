@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-20T07:50:41Z",
+  "items": [
+    {
+      "id": "cafe_cup",
+      "name": "Cup label · Latte",
+      "version": "1.0.0",
+      "author": "OpenThermalPrint",
+      "description": "Takeaway cup label with drink name and order line. Fits 384-dot (48 mm) paper.",
+      "minAppVersion": "1.0.2",
+      "size": 849,
+      "sha256": "230e74724d5525315ff84509ee14efd0689e11288bc900da37792507da09ce13",
+      "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json"
+    },
+    {
+      "id": "price_tag_199",
+      "name": "Price tag · 199 ₽",
+      "version": "1.0.0",
+      "author": "OpenThermalPrint",
+      "description": "Large price with a small caption. Fits 384-dot (48 mm) paper.",
+      "minAppVersion": "1.0.2",
+      "size": 615,
+      "sha256": "59fa9f595658a28ae3069aa0553e774020908b2ba37793017434d867e28ed53d",
+      "url": "labels/price_tag_199/price_tag_199-1.0.0.otptemplate.json"
+    }
+  ]
+}

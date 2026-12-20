@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "name": "Cup label · Latte",
+  "design": {
+    "elements": [
+      {
+        "id": "drink",
+        "kind": "TEXT",
+        "text": "Latte",
+        "xDots": 24,
+        "yDots": 12,
+        "widthDots": 336,
+        "fontSizeDots": 64,
+        "bold": true,
+        "align": "CENTER",
+        "font": "SANS"
+      },
+      {
+        "id": "details",
+        "kind": "TEXT",
+        "text": "Oat milk · no sugar",
+        "xDots": 24,
+        "yDots": 96,
+        "widthDots": 336,
+        "fontSizeDots": 26,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "order",
+        "kind": "BARCODE",
+        "text": "123456789012",
+        "xDots": 48,
+        "yDots": 140,
+        "widthDots": 288,
+        "heightDots": 70,
+        "barcodeType": "CODE128"
+      }
+    ]
+  },
+  "assets": []
+}

@@ -32,7 +32,11 @@ to the template is published as `preview`.
 
 ## Adding or updating a template
 
-1. Create `labels/<id>/`.
+Anyone can contribute a label through a pull request on
+[GitHub](https://github.com/OLEGator-Screb/OpenThermalPrint-labels). No app release is
+needed: merged entries reach the app through **Labels → Refresh catalog**.
+
+1. Fork this repository and create `labels/<id>/`.
 2. Export a design from the app (**Templates → Export**) or write the
    `*.otptemplate.json` by hand. Put exactly one template file in the directory.
 3. Add `meta.json`:
@@ -55,7 +59,8 @@ to the template is published as `preview`.
    menus list them even before a matching label is published.
 5. Run `python3 tools/build_index.py` to update `index.json` (size, SHA-256, name and
    declared filters).
-6. Commit everything.
+6. Commit everything and open a pull request. A maintainer reviews the template, preview
+   and metadata before merging.
 
 Templates are plain JSON data: text, QR, barcode, image and font blocks. Embedded images
 and fonts are base64 assets; importing checks and extracts them like any locally imported

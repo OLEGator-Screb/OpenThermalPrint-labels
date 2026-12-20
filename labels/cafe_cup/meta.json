@@ -2,5 +2,13 @@
   "version": "1.0.0",
   "author": "OpenThermalPrint",
   "description": "Takeaway cup label with drink name and order line. Fits 384-dot (48 mm) paper.",
-  "minAppVersion": "1.0.2"
+  "minAppVersion": "1.0.2",
+  "category": "Drinks",
+  "tags": [
+    "coffee",
+    "cafe",
+    "cup"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
 }

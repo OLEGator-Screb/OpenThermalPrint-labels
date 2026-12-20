@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T08:38:25Z",
+  "generatedAt": "2026-12-20T08:57:21Z",
   "items": [
     {
       "id": "cafe_cup",
@@ -12,6 +12,14 @@
       "size": 849,
       "sha256": "230e74724d5525315ff84509ee14efd0689e11288bc900da37792507da09ce13",
       "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json",
+      "category": "Drinks",
+      "tags": [
+        "coffee",
+        "cafe",
+        "cup"
+      ],
+      "widthDots": 384,
+      "heightDots": 224,
       "preview": "labels/cafe_cup/preview.png"
     },
     {
@@ -24,6 +32,14 @@
       "size": 615,
       "sha256": "59fa9f595658a28ae3069aa0553e774020908b2ba37793017434d867e28ed53d",
       "url": "labels/price_tag_199/price_tag_199-1.0.0.otptemplate.json",
+      "category": "Retail",
+      "tags": [
+        "price",
+        "retail",
+        "sale"
+      ],
+      "widthDots": 384,
+      "heightDots": 162,
       "preview": "labels/price_tag_199/preview.png"
     }
   ]

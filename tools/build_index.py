@@ -3,7 +3,8 @@
 
 Layout (one directory per catalog entry):
 
-    labels/<id>/meta.json            version, author, description, minAppVersion
+    labels/<id>/meta.json            version, author, description, minAppVersion,
+                                     optional category, tags, widthDots, heightDots
     labels/<id>/<file>.otptemplate.json
 
 The display name is read from the template file itself (`name` field). The entry id is
@@ -75,6 +76,25 @@ def collect() -> list[dict]:
             "sha256": hashlib.sha256(data).hexdigest(),
             "url": template_file.relative_to(ROOT).as_posix(),
         }
+        category = str(meta.get("category", "")).strip()
+        if category:
+            item["category"] = category
+        raw_tags = meta.get("tags", [])
+        if not isinstance(raw_tags, list):
+            sys.exit(f"{entry_dir}: meta.json tags must be a list")
+        tags: list[str] = []
+        for raw_tag in raw_tags:
+            tag = str(raw_tag).strip()
+            if tag and tag not in tags:
+                tags.append(tag)
+        if tags:
+            item["tags"] = tags
+        for key in ("widthDots", "heightDots"):
+            value = meta.get(key, 0)
+            if isinstance(value, bool) or not isinstance(value, int) or value < 0:
+                sys.exit(f"{entry_dir}: meta.json {key} must be a non-negative integer")
+            if value:
+                item[key] = value
         preview_file = entry_dir / "preview.png"
         if preview_file.is_file():
             item["preview"] = preview_file.relative_to(ROOT).as_posix()

@@ -2,5 +2,13 @@
   "version": "1.0.0",
   "author": "OpenThermalPrint",
   "description": "Large price with a small caption. Fits 384-dot (48 mm) paper.",
-  "minAppVersion": "1.0.2"
+  "minAppVersion": "1.0.2",
+  "category": "Retail",
+  "tags": [
+    "price",
+    "retail",
+    "sale"
+  ],
+  "widthDots": 384,
+  "heightDots": 162
 }

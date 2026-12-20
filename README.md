@@ -1,7 +1,7 @@
 # OpenThermalPrint labels
 
 Label template gallery for [OpenThermalPrint](../OpenThermalPrint). The app reads the
-static `index.json` from **Print → Labels & templates → Catalog**.
+static `index.json` from the **Labels** tab.
 
 Unlike plugins, labels have no official/community split: every entry is one reviewed
 `*.otptemplate.json` template.
@@ -16,8 +16,10 @@ tools/build_index.py
 ```
 
 `meta.json` holds catalog metadata: `version`, `author`, `description`, optional
-`minAppVersion`. The template file provides the display `name` and the design itself
-(`schema: 2`).
+`minAppVersion`, `category`, `tags` (list of search keywords), `widthDots` and
+`heightDots` (label size in printer dots, used to scale the preview and filter by
+size). The template file provides the display `name` and the design itself
+(`schema: 2`). A `preview.png` next to the template is published as `preview`.
 
 ## Adding or updating a template
 
@@ -31,7 +33,11 @@ tools/build_index.py
      "version": "1.0.0",
      "author": "OpenThermalPrint",
      "description": "Large price with a small caption. Fits 384-dot (48 mm) paper.",
-     "minAppVersion": "1.0.2"
+     "minAppVersion": "1.0.2",
+     "category": "Retail",
+     "tags": ["price", "retail", "sale"],
+     "widthDots": 384,
+     "heightDots": 162
    }
    ```
 
@@ -49,7 +55,7 @@ python3 -m http.server 8001 --bind 0.0.0.0
 ```
 
 Debug builds default to `http://10.0.2.2:8001/` for labels. The URL is editable in the
-app: **Plugins → Plugin catalog → gear icon → Labels repository URL**.
+app: **Labels tab → gear icon → Labels repository URL**.
 
 ## Index format (schema 1)
 
@@ -67,7 +73,12 @@ app: **Plugins → Plugin catalog → gear icon → Labels repository URL**.
       "minAppVersion": "1.0.2",
       "size": 849,
       "sha256": "…",
-      "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json"
+      "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json",
+      "preview": "labels/cafe_cup/preview.png",
+      "category": "Drinks",
+      "tags": ["coffee", "cafe", "cup"],
+      "widthDots": 384,
+      "heightDots": 224
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "categories": [
+    "Drinks",
+    "Retail"
+  ],
+  "shapes": [
+    "Landscape"
+  ],
+  "sizes": [
+    {
+      "widthDots": 384,
+      "heightDots": 224,
+      "label": "48 × 28 mm"
+    },
+    {
+      "widthDots": 384,
+      "heightDots": 162,
+      "label": "48 × 20 mm"
+    }
+  ],
+  "tags": [
+    "cafe",
+    "coffee",
+    "cup",
+    "price",
+    "retail",
+    "sale"
+  ]
+}

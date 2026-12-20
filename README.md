@@ -9,17 +9,26 @@ Unlike plugins, labels have no official/community split: every entry is one revi
 ## Layout
 
 ```text
+filters.json
 index.json
 labels/<id>/meta.json
 labels/<id>/<file>.otptemplate.json
 tools/build_index.py
 ```
 
+`filters.json` declares the filter menus shown in the app: `categories`, `shapes`,
+`sizes` (`widthDots`, `heightDots`, optional display `label`) and `tags`. Running
+`tools/build_index.py` copies these declarations into `index.json`, so editing
+`filters.json` and refreshing the catalog in the app updates the filters without
+reinstalling the app. Values used by individual labels are merged in automatically.
+
 `meta.json` holds catalog metadata: `version`, `author`, `description`, optional
-`minAppVersion`, `category`, `tags` (list of search keywords), `widthDots` and
-`heightDots` (label size in printer dots, used to scale the preview and filter by
-size). The template file provides the display `name` and the design itself
-(`schema: 2`). A `preview.png` next to the template is published as `preview`.
+`minAppVersion`, `category`, `shape` (for example `Landscape`, `Portrait`, `Square`),
+`tags` (list of search keywords), `widthDots` and `heightDots` (label size in printer
+dots, used to scale the preview and filter by size). When `shape` is omitted it is
+derived from the dot dimensions (`Landscape`, `Portrait` or `Square`). The template file
+provides the display `name` and the design itself (`schema: 2`). A `preview.png` next
+to the template is published as `preview`.
 
 ## Adding or updating a template
 
@@ -35,14 +44,18 @@ size). The template file provides the display `name` and the design itself
      "description": "Large price with a small caption. Fits 384-dot (48 mm) paper.",
      "minAppVersion": "1.0.2",
      "category": "Retail",
+     "shape": "Landscape",
      "tags": ["price", "retail", "sale"],
      "widthDots": 384,
      "heightDots": 162
    }
    ```
 
-4. Run `python3 tools/build_index.py` to update `index.json` (size, SHA-256, name).
-5. Commit everything.
+4. Optionally add the category, shape, size and tags to `filters.json` so the filter
+   menus list them even before a matching label is published.
+5. Run `python3 tools/build_index.py` to update `index.json` (size, SHA-256, name and
+   declared filters).
+6. Commit everything.
 
 Templates are plain JSON data: text, QR, barcode, image and font blocks. Embedded images
 and fonts are base64 assets; importing checks and extracts them like any locally imported
@@ -63,6 +76,16 @@ app: **Labels tab → gear icon → Labels repository URL**.
 {
   "schema": 1,
   "generatedAt": "2026-12-20T00:00:00Z",
+  "categories": ["Drinks", "Retail"],
+  "shapes": ["Landscape"],
+  "sizes": [
+    {
+      "widthDots": 384,
+      "heightDots": 224,
+      "label": "48 × 28 mm"
+    }
+  ],
+  "tags": ["cafe", "coffee", "cup", "price", "retail", "sale"],
   "items": [
     {
       "id": "cafe_cup",
@@ -76,6 +99,7 @@ app: **Labels tab → gear icon → Labels repository URL**.
       "url": "labels/cafe_cup/cafe_cup-1.0.0.otptemplate.json",
       "preview": "labels/cafe_cup/preview.png",
       "category": "Drinks",
+      "shape": "Landscape",
       "tags": ["coffee", "cafe", "cup"],
       "widthDots": 384,
       "heightDots": 224
@@ -85,4 +109,6 @@ app: **Labels tab → gear icon → Labels repository URL**.
 ```
 
 `url` is relative to the repository root. The app verifies `size` and `sha256` before
-importing and rejects unsafe or duplicate entries.
+importing and rejects unsafe or duplicate entries. The top-level `categories`,
+`shapes`, `sizes` and `tags` lists are optional; the app merges them with values from
+the entries.

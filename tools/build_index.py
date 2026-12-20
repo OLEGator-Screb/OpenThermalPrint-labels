@@ -3,12 +3,17 @@
 
 Layout (one directory per catalog entry):
 
-    labels/<id>/meta.json            version, author, description, minAppVersion,
-                                     optional category, tags, widthDots, heightDots
+    filters.json                    optional declared filter values (categories,
+                                     sizes, shapes, tags) published in index.json
+    labels/<id>/meta.json           version, author, description, minAppVersion,
+                                     optional category, tags, shape, widthDots, heightDots
     labels/<id>/<file>.otptemplate.json
 
 The display name is read from the template file itself (`name` field). The entry id is
 the directory name; the version comes from meta.json.
+
+Declared filters are merged with values found in per-label metadata, so the app can
+refresh its filter menus by downloading index.json without reinstalling the app.
 
 Usage:
     python3 tools/build_index.py
@@ -23,7 +28,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LABELS_DIR = ROOT / "labels"
+FILTERS_FILE = ROOT / "filters.json"
 REQUIRED_META = ("version", "description")
+FILTER_KEYS = ("categories", "shapes", "sizes", "tags")
 
 
 def read_json(path: Path):
@@ -31,6 +38,103 @@ def read_json(path: Path):
         return json.loads(path.read_text(encoding="utf-8"))
     except json.JSONDecodeError as error:
         sys.exit(f"Invalid JSON in {path}: {error}")
+
+
+def resolved_shape(meta: dict, entry_dir: Path) -> str:
+    shape = meta.get("shape", "")
+    if shape is None:
+        shape = ""
+    if not isinstance(shape, str):
+        sys.exit(f"{entry_dir}: meta.json shape must be a string")
+    shape = shape.strip()
+    if shape:
+        return shape
+    width = meta.get("widthDots", 0)
+    height = meta.get("heightDots", 0)
+    if isinstance(width, int) and isinstance(height, int) and width > 0 and height > 0:
+        if width > height:
+            return "Landscape"
+        if width < height:
+            return "Portrait"
+        return "Square"
+    return ""
+
+
+def read_filter_values(raw, name: str, path: Path) -> list[str]:
+    if raw is None:
+        return []
+    if not isinstance(raw, list):
+        sys.exit(f"{path}: {name} must be a list")
+    values: list[str] = []
+    seen: set[str] = set()
+    for item in raw:
+        if not isinstance(item, str):
+            sys.exit(f"{path}: {name} entries must be strings")
+        value = item.strip()
+        if not value:
+            sys.exit(f"{path}: {name} must not contain blank values")
+        key = value.lower()
+        if key in seen:
+            sys.exit(f"{path}: {name} contains duplicate value '{value}'")
+        seen.add(key)
+        values.append(value)
+    return values
+
+
+def read_filter_sizes(raw, path: Path) -> list[dict]:
+    if raw is None:
+        return []
+    if not isinstance(raw, list):
+        sys.exit(f"{path}: sizes must be a list")
+    sizes: list[dict] = []
+    seen: set[tuple[int, int]] = set()
+    for item in raw:
+        if not isinstance(item, dict):
+            sys.exit(f"{path}: sizes entries must be objects")
+        width = item.get("widthDots")
+        height = item.get("heightDots")
+        for key, value in (("widthDots", width), ("heightDots", height)):
+            if isinstance(value, bool) or not isinstance(value, int) or value <= 0:
+                sys.exit(f"{path}: size {key} must be a positive integer")
+        key = (width, height)
+        if key in seen:
+            sys.exit(f"{path}: duplicate size {width}x{height}")
+        seen.add(key)
+        size = {"widthDots": width, "heightDots": height}
+        label = item.get("label", "")
+        if label is not None:
+            if not isinstance(label, str):
+                sys.exit(f"{path}: size label must be a string")
+            label = label.strip()
+            if label:
+                size["label"] = label
+        sizes.append(size)
+    return sizes
+
+
+def read_filters() -> dict:
+    if not FILTERS_FILE.is_file():
+        return {}
+    data = read_json(FILTERS_FILE)
+    if not isinstance(data, dict):
+        sys.exit(f"{FILTERS_FILE}: expected a JSON object")
+    unknown = sorted(set(data) - set(FILTER_KEYS))
+    if unknown:
+        sys.exit(f"{FILTERS_FILE}: unknown key(s): {', '.join(unknown)}")
+    filters: dict = {}
+    categories = read_filter_values(data.get("categories"), "categories", FILTERS_FILE)
+    if categories:
+        filters["categories"] = categories
+    shapes = read_filter_values(data.get("shapes"), "shapes", FILTERS_FILE)
+    if shapes:
+        filters["shapes"] = shapes
+    tags = read_filter_values(data.get("tags"), "tags", FILTERS_FILE)
+    if tags:
+        filters["tags"] = tags
+    sizes = read_filter_sizes(data.get("sizes"), FILTERS_FILE)
+    if sizes:
+        filters["sizes"] = sizes
+    return filters
 
 
 def collect() -> list[dict]:
@@ -49,6 +153,8 @@ def collect() -> list[dict]:
         if not meta_path.is_file():
             sys.exit(f"{entry_dir}: missing meta.json")
         meta = read_json(meta_path)
+        if not isinstance(meta, dict):
+            sys.exit(f"{meta_path}: expected a JSON object")
         missing = [key for key in REQUIRED_META if not str(meta.get(key, "")).strip()]
         if missing:
             sys.exit(f"{entry_dir}: meta.json must define {', '.join(missing)}")
@@ -76,10 +182,17 @@ def collect() -> list[dict]:
             "sha256": hashlib.sha256(data).hexdigest(),
             "url": template_file.relative_to(ROOT).as_posix(),
         }
-        category = str(meta.get("category", "")).strip()
+        category = meta.get("category", "")
+        if category is None:
+            category = ""
+        if not isinstance(category, str):
+            sys.exit(f"{entry_dir}: meta.json category must be a string")
+        category = category.strip()
         if category:
             item["category"] = category
         raw_tags = meta.get("tags", [])
+        if raw_tags is None:
+            raw_tags = []
         if not isinstance(raw_tags, list):
             sys.exit(f"{entry_dir}: meta.json tags must be a list")
         tags: list[str] = []
@@ -89,6 +202,9 @@ def collect() -> list[dict]:
                 tags.append(tag)
         if tags:
             item["tags"] = tags
+        shape = resolved_shape(meta, entry_dir)
+        if shape:
+            item["shape"] = shape
         for key in ("widthDots", "heightDots"):
             value = meta.get(key, 0)
             if isinstance(value, bool) or not isinstance(value, int) or value < 0:
@@ -102,24 +218,32 @@ def collect() -> list[dict]:
     return sorted(items, key=lambda item: item["id"])
 
 
-def write_index(items: list[dict]) -> None:
+def write_index(items: list[dict], filters: dict) -> None:
     path = ROOT / "index.json"
+    body = {
+        "schema": 1,
+        **filters,
+        "items": items,
+    }
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     generated_at = now
     if path.is_file():
         try:
             old = json.loads(path.read_text(encoding="utf-8"))
-            if old.get("schema") == 1 and old.get("items") == items:
+            if not isinstance(old, dict):
+                old = {}
+            old_body = {key: value for key, value in old.items() if key != "generatedAt"}
+            if old_body == body:
                 generated_at = old.get("generatedAt", now)
         except json.JSONDecodeError:
             pass
-    payload = {"schema": 1, "generatedAt": generated_at, "items": items}
+    payload = {"schema": 1, "generatedAt": generated_at, **filters, "items": items}
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"index.json: {len(items)} item(s)")
 
 
 def main() -> None:
-    write_index(collect())
+    write_index(collect(), read_filters())
 
 
 if __name__ == "__main__":

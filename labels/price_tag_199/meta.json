@@ -4,6 +4,7 @@
   "description": "Large price with a small caption. Fits 384-dot (48 mm) paper.",
   "minAppVersion": "1.0.2",
   "category": "Retail",
+  "shape": "Landscape",
   "tags": [
     "price",
     "retail",

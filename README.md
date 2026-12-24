@@ -11,8 +11,11 @@ Unlike plugins, labels have no official/community split: every entry is one revi
 ```text
 filters.json
 index.json
-labels/<id>/meta.json
-labels/<id>/<file>.otptemplate.json
+labels/templates/<id>/meta.json
+labels/templates/<id>/<file>.otptemplate.json
+labels/borders/<id>/...
+labels/icons/<id>/...
+labels/shapes/<id>/...
 tools/build_index.py
 ```
 
@@ -43,7 +46,9 @@ Prefer to open the pull request yourself? Anyone can contribute a label through 
 request on [GitHub](https://github.com/OLEGator-Screb/OpenThermalPrint-labels). No app
 release is needed: merged entries reach the app through **Labels → Refresh catalog**.
 
-1. Fork this repository and create `labels/<id>/`.
+1. Fork this repository and create `labels/<folder>/<id>/` (for example
+   `labels/templates/christmas_gift_tag/`, `labels/borders/floral_frame/`,
+   `labels/icons/cat/` or `labels/shapes/heart_outline/`).
 2. Export a design from the app (**Templates → Export**) or write the
    `*.otptemplate.json` by hand. Put exactly one template file in the directory.
 3. Add `meta.json`:

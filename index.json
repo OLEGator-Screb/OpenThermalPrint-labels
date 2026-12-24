@@ -1,6 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T13:20:18Z",
+  "generatedAt": "2026-12-24T13:32:57Z",
+  "kinds": [
+    "Labels",
+    "Borders",
+    "Shapes",
+    "Icons"
+  ],
   "categories": [
     "Christmas",
     "Celebrations",
@@ -98,6 +104,7 @@
   "items": [
     {
       "id": "address_label",
+      "kind": "Labels",
       "name": "Address label",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -121,6 +128,7 @@
     },
     {
       "id": "alarm_clock",
+      "kind": "Icons",
       "name": "Icon · Alarm clock",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -143,6 +151,7 @@
     },
     {
       "id": "arrow",
+      "kind": "Shapes",
       "name": "Shape · Arrow",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -164,6 +173,7 @@
     },
     {
       "id": "badge",
+      "kind": "Shapes",
       "name": "Shape · Badge",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -186,6 +196,7 @@
     },
     {
       "id": "banner_ribbon",
+      "kind": "Shapes",
       "name": "Shape · Banner ribbon",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -208,6 +219,7 @@
     },
     {
       "id": "banner_ribbon_border",
+      "kind": "Borders",
       "name": "Banner ribbon",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -231,6 +243,7 @@
     },
     {
       "id": "birthday_cupcake_label",
+      "kind": "Labels",
       "name": "Birthday cupcake label",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -254,6 +267,7 @@
     },
     {
       "id": "bow",
+      "kind": "Icons",
       "name": "Icon · Bow",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -276,6 +290,7 @@
     },
     {
       "id": "cafe_cup",
+      "kind": "Labels",
       "name": "Cup label · Latte",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -297,6 +312,7 @@
     },
     {
       "id": "cat",
+      "kind": "Icons",
       "name": "Icon · Cat",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -319,6 +335,7 @@
     },
     {
       "id": "christmas_gift_tag",
+      "kind": "Labels",
       "name": "Gift tag · Christmas",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -342,6 +359,7 @@
     },
     {
       "id": "christmas_lights",
+      "kind": "Borders",
       "name": "Christmas lights garland",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -365,6 +383,7 @@
     },
     {
       "id": "christmas_menu_card",
+      "kind": "Labels",
       "name": "Christmas menu card",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -388,6 +407,7 @@
     },
     {
       "id": "circle_outline",
+      "kind": "Shapes",
       "name": "Shape · Circle outline",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -409,6 +429,7 @@
     },
     {
       "id": "cloud",
+      "kind": "Shapes",
       "name": "Shape · Cloud",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -430,6 +451,7 @@
     },
     {
       "id": "coffee_cup",
+      "kind": "Icons",
       "name": "Icon · Coffee cup",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -452,6 +474,7 @@
     },
     {
       "id": "dashed_rounded",
+      "kind": "Borders",
       "name": "Dashed rounded frame",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -475,6 +498,7 @@
     },
     {
       "id": "dots",
+      "kind": "Borders",
       "name": "Dotted border",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -498,6 +522,7 @@
     },
     {
       "id": "double_line",
+      "kind": "Borders",
       "name": "Double line frame",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -521,6 +546,7 @@
     },
     {
       "id": "flag",
+      "kind": "Shapes",
       "name": "Shape · Flag",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -542,6 +568,7 @@
     },
     {
       "id": "floral_frame",
+      "kind": "Borders",
       "name": "Floral frame",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -565,6 +592,7 @@
     },
     {
       "id": "flower",
+      "kind": "Icons",
       "name": "Icon · Flower",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -587,6 +615,7 @@
     },
     {
       "id": "food_gift_tag_jam",
+      "kind": "Labels",
       "name": "Food gift tag · Jam",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -610,6 +639,7 @@
     },
     {
       "id": "food_lunch_box",
+      "kind": "Labels",
       "name": "Lunch box label",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -633,6 +663,7 @@
     },
     {
       "id": "football",
+      "kind": "Icons",
       "name": "Icon · Football",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -655,6 +686,7 @@
     },
     {
       "id": "gift",
+      "kind": "Icons",
       "name": "Icon · Gift",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -677,6 +709,7 @@
     },
     {
       "id": "heart",
+      "kind": "Icons",
       "name": "Icon · Heart",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -698,6 +731,7 @@
     },
     {
       "id": "heart_outline",
+      "kind": "Shapes",
       "name": "Shape · Heart outline",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -719,6 +753,7 @@
     },
     {
       "id": "hearts",
+      "kind": "Borders",
       "name": "Heart border",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -742,6 +777,7 @@
     },
     {
       "id": "hexagon",
+      "kind": "Shapes",
       "name": "Shape · Hexagon",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -763,6 +799,7 @@
     },
     {
       "id": "leaf_sprout",
+      "kind": "Icons",
       "name": "Icon · Leaf sprout",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -785,6 +822,7 @@
     },
     {
       "id": "leaves_wreath",
+      "kind": "Borders",
       "name": "Leaves wreath",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -808,6 +846,7 @@
     },
     {
       "id": "moon_cloud",
+      "kind": "Icons",
       "name": "Icon · Moon and cloud",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -830,6 +869,7 @@
     },
     {
       "id": "new_year_party_invite",
+      "kind": "Labels",
       "name": "New Year party invite",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -853,6 +893,7 @@
     },
     {
       "id": "ornate_corners",
+      "kind": "Borders",
       "name": "Ornate corners",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -876,6 +917,7 @@
     },
     {
       "id": "paw",
+      "kind": "Icons",
       "name": "Icon · Paw",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -898,6 +940,7 @@
     },
     {
       "id": "plug",
+      "kind": "Icons",
       "name": "Icon · Plug",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -920,6 +963,7 @@
     },
     {
       "id": "price_tag_199",
+      "kind": "Labels",
       "name": "Price tag · 199 ₽",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -941,6 +985,7 @@
     },
     {
       "id": "qr_note",
+      "kind": "Labels",
       "name": "QR note · Menu",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -964,6 +1009,7 @@
     },
     {
       "id": "rounded_rect_frame",
+      "kind": "Shapes",
       "name": "Shape · Rounded rectangle frame",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -985,6 +1031,7 @@
     },
     {
       "id": "scalloped",
+      "kind": "Borders",
       "name": "Scalloped frame",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1008,6 +1055,7 @@
     },
     {
       "id": "shop_product_label",
+      "kind": "Labels",
       "name": "Product label · Wool socks",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1031,6 +1079,7 @@
     },
     {
       "id": "shop_sale_tag",
+      "kind": "Labels",
       "name": "Sale tag · -20%",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1054,6 +1103,7 @@
     },
     {
       "id": "snowflake",
+      "kind": "Icons",
       "name": "Icon · Snowflake",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1076,6 +1126,7 @@
     },
     {
       "id": "snowflakes",
+      "kind": "Borders",
       "name": "Snowflake border",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1099,6 +1150,7 @@
     },
     {
       "id": "snowman",
+      "kind": "Icons",
       "name": "Icon · Snowman",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1121,6 +1173,7 @@
     },
     {
       "id": "sparkles",
+      "kind": "Icons",
       "name": "Icon · Sparkles",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1143,6 +1196,7 @@
     },
     {
       "id": "speech_bubble",
+      "kind": "Shapes",
       "name": "Shape · Speech bubble",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1165,6 +1219,7 @@
     },
     {
       "id": "star",
+      "kind": "Icons",
       "name": "Icon · Star",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1186,6 +1241,7 @@
     },
     {
       "id": "star_shape",
+      "kind": "Shapes",
       "name": "Shape · Star",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1207,6 +1263,7 @@
     },
     {
       "id": "stars",
+      "kind": "Borders",
       "name": "Star border",
       "version": "1.0.0",
       "author": "OpenThermalPrint",
@@ -1230,6 +1287,7 @@
     },
     {
       "id": "tag",
+      "kind": "Shapes",
       "name": "Shape · Tag",
       "version": "1.0.0",
       "author": "OpenThermalPrint",

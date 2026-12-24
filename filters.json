@@ -1,4 +1,10 @@
 {
+  "kinds": [
+    "Labels",
+    "Borders",
+    "Shapes",
+    "Icons"
+  ],
   "categories": [
     "Christmas",
     "Celebrations",

@@ -34,7 +34,8 @@ ROOT = Path(__file__).resolve().parent.parent
 LABELS_DIR = ROOT / "labels"
 FILTERS_FILE = ROOT / "filters.json"
 REQUIRED_META = ("version", "description")
-FILTER_KEYS = ("categories", "shapes", "sizes", "tags")
+FILTER_KEYS = ("kinds", "categories", "shapes", "sizes", "tags")
+KIND_BY_FOLDER = {"templates": "Labels", "borders": "Borders", "icons": "Icons", "shapes": "Shapes"}
 
 
 def read_json(path: Path):
@@ -126,6 +127,9 @@ def read_filters() -> dict:
     if unknown:
         sys.exit(f"{FILTERS_FILE}: unknown key(s): {', '.join(unknown)}")
     filters: dict = {}
+    kinds = read_filter_values(data.get("kinds"), "kinds", FILTERS_FILE)
+    if kinds:
+        filters["kinds"] = kinds
     categories = read_filter_values(data.get("categories"), "categories", FILTERS_FILE)
     if categories:
         filters["categories"] = categories
@@ -185,8 +189,19 @@ def collect() -> list[dict]:
         if not name:
             sys.exit(f"{template_file}: template name is empty")
         data = template_file.read_bytes()
+        kind = meta.get("kind", "")
+        if kind is None:
+            kind = ""
+        if not isinstance(kind, str):
+            sys.exit(f"{entry_dir}: meta.json kind must be a string")
+        kind = kind.strip()
+        if not kind:
+            relative_parts = entry_dir.relative_to(LABELS_DIR).parts
+            folder = relative_parts[0].lower() if len(relative_parts) > 1 else ""
+            kind = KIND_BY_FOLDER.get(folder, "Labels")
         item = {
             "id": entry_id,
+            "kind": kind,
             "name": name,
             "version": str(meta["version"]),
             "author": str(meta.get("author", "")),

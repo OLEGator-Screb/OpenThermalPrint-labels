@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Rounded speech bubble shape with a tail.",
+  "minAppVersion": "1.1.1",
+  "category": "Shapes",
+  "shape": "Landscape",
+  "tags": [
+    "speech",
+    "bubble",
+    "shape",
+    "note",
+    "shape"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

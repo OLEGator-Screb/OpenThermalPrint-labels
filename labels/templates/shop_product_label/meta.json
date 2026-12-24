@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Product label with tag icon, name, size, price and barcode.",
+  "minAppVersion": "1.1.1",
+  "category": "Shop",
+  "shape": "Landscape",
+  "tags": [
+    "shop",
+    "product",
+    "price",
+    "barcode",
+    "tag"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Ribbon banner across the top for a header with room for text below.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "ribbon",
+    "banner",
+    "header"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

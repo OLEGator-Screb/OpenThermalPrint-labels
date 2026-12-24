@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Classic twin-bell alarm clock icon.",
+  "minAppVersion": "1.1.1",
+  "category": "Icons",
+  "shape": "Landscape",
+  "tags": [
+    "clock",
+    "alarm",
+    "time",
+    "icon",
+    "icon"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

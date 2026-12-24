@@ -1,0 +1,77 @@
+{
+  "schema": 2,
+  "name": "Gift tag · Christmas",
+  "design": {
+    "elements": [
+      {
+        "id": "snowflake",
+        "kind": "IMAGE",
+        "imagePath": "asset:snowflake",
+        "xDots": 96,
+        "yDots": 24,
+        "widthDots": 96,
+        "heightDots": 96
+      },
+      {
+        "id": "caption",
+        "kind": "TEXT",
+        "text": "GIFT TAG",
+        "xDots": 32,
+        "yDots": 136,
+        "widthDots": 224,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "to",
+        "kind": "TEXT",
+        "text": "To:",
+        "xDots": 36,
+        "yDots": 174,
+        "widthDots": 216,
+        "fontSizeDots": 34,
+        "bold": true,
+        "italic": false,
+        "align": "LEFT",
+        "font": "SANS"
+      },
+      {
+        "id": "from",
+        "kind": "TEXT",
+        "text": "From:",
+        "xDots": 36,
+        "yDots": 224,
+        "widthDots": 216,
+        "fontSizeDots": 34,
+        "bold": true,
+        "italic": false,
+        "align": "LEFT",
+        "font": "SANS"
+      },
+      {
+        "id": "greeting",
+        "kind": "TEXT",
+        "text": "Merry Christmas",
+        "xDots": 16,
+        "yDots": 302,
+        "widthDots": 256,
+        "fontSizeDots": 28,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SERIF"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "snowflake",
+      "fileName": "snowflake.png",
+      "mimeType": "image/png",
+      "base64": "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"
+    }
+  ]
+}

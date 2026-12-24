@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Soccer ball icon with pentagon panels and seams.",
+  "minAppVersion": "1.1.1",
+  "category": "Icons",
+  "shape": "Landscape",
+  "tags": [
+    "football",
+    "sport",
+    "ball",
+    "icon",
+    "icon"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

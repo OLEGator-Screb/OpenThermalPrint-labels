@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Homemade jam jar tag with leaf icon, flavour, weight and barcode.",
+  "minAppVersion": "1.1.1",
+  "category": "Food",
+  "shape": "Landscape",
+  "tags": [
+    "food",
+    "jam",
+    "gift",
+    "tag",
+    "barcode"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

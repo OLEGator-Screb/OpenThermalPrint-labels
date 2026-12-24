@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "name": "Sale tag · -20%",
+  "design": {
+    "elements": [
+      {
+        "id": "star",
+        "kind": "IMAGE",
+        "imagePath": "asset:star",
+        "xDots": 316,
+        "yDots": 16,
+        "widthDots": 48,
+        "heightDots": 48
+      },
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "SALE",
+        "xDots": 24,
+        "yDots": 14,
+        "widthDots": 336,
+        "fontSizeDots": 76,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "discount",
+        "kind": "TEXT",
+        "text": "-20%",
+        "xDots": 24,
+        "yDots": 100,
+        "widthDots": 336,
+        "fontSizeDots": 64,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SERIF"
+      },
+      {
+        "id": "caption",
+        "kind": "TEXT",
+        "text": "All winter items",
+        "xDots": 24,
+        "yDots": 180,
+        "widthDots": 336,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SANS"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "star",
+      "fileName": "star.png",
+      "mimeType": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAIAAADYYG7QAAAE9UlEQVR42u1YSUgrWxCt7o4JIm0GRWNAwVZBBEmMKG5iwBEniAiCC0GJuMjClWhcuTS4CA47xREHENRsVBCNGwVRCOhKIkEwiSDPKWNLt3be4n7yRf0xJv1UPq92t293cbrqVNW5FwuFQvCTDIcfZv9TQJOTk5OTk/wgCsVtTqeTIAiCIJxOZ/zeeIjQ7Ozs8/Pz8/Pz3Nzc90eI4ziKopAriqI4jovTYbyAdnd3AaC4uFitVgOA1Wr95pRNTU0BgF6v1+v14WU8hsXTGD0ej0KhCIVCbrcbx3GFQsFx3NXVlVQq/Z6yX1hYCAaDLS0tUqlULBY3Nzc/Pj4uLy9/G6mLiooAYG9vDy2tVisAqNXq7yH1yckJAGRnZ4cri+O43NxcALDZbN9A6omJCQDo6urCMOwfPmJYR0cHAExPT391ymialkqlBEFcXl6+fO5yuQiCkEgkwWDwS1O2uLgIAA0NDW+36uvrAWBpaemLAHm9XpfLpdVqAWBtbe3tC2trawCg1WpdLpfX6/2s/3/70MPDg8Viub299fl8Xq/X5/N5PB6PxxNe+ny++/v7cK7T09OdTmdCQsIrDrAsm5mZeX19HX4ilUpJkiRJMjk5mSRJsVgsFovDy5SUFJ1OJ5FIXnPIaDRGZptAIJDJZBRFqVQqjUazuLgYIaEajUalUlEUJZPJBAJBZM9Go/GdCDkcjrq6uvPzcwzDBgYGSktL0d9IJBL0f4mJiTGXDk3TKMYPDw8o6kdHR0NDQ6FQKC8vb2trKycn550q83g8TU1NAECS5Pr6euiP2ebmJspRTU3N3d1dJFI/PT319/ejptLf3x+/nHgrV0wmE47jANDd3c2ybFRVtrS0hBLU2toaCAT4QkPTdHt7OwCIRKKZmZnPlb3NZsvKygIApVJ5cXERPxqXy1VSUgIACoXi8PAwlj50dXVVVlYGAKmpqeEJGpsdHBzI5XI0el819881xsfHx87OTlTzY2NjsaGZmJgQCoUA0NbW9uFIiapTm81mgiAAwGAwvKVhBGNZ1mAwAABBEGazmc/Rsb29jXTg+Ph49IDGx8dRp97e3uZZflRXV9fW1qKJEX0/RC/X1tZWV1fzLD84jktPT8dx/NevX9FH6ObmBsfxtLS06PtZtICQPoxBniKZe3p6ynPK0PmrsrLys1MMfYI+5/PUgTxWVFS8u8swDMMwEQDt7OzwySGGYUiSFAqFfr//7e7KyopcLpfL5SsrK293/X6/UCgkSZJhGN44tL+/DwDl5eWvnrvdbp1O9/L3dDqd2+1+9Vp5eTkA7O/v88YhFPCqqqqXcZ2fny8sLLRYLBkZGaurqxsbG5mZmRaLpaCgYHR0lOO4GGkUDWqNRgMABwcHaOlwOBA4DMPa29tvb2/DcqqnpwdJC41Gc3Z2FjnAMaYsEAiIRCJEApZlR0ZGkpKSACAnJ2d3d/fd/Obn5wNAYmLi4OAg+io5Ofm/KPhpQJubmwDQ2Nh4enqK9INAIOjp6YngnabpwcFBNFCVSuXx8XFDQwMAbG1t8QCot7cXAPLz89EBQ61WR3lSttls6NIoISEBxay3t5cHQKjVohSYTKbPTnuTyRQ+HRQVFcULKBgMIpJqtVq73R6bHrLb7ehgieP4h3ro4wur4eHh1NTUzs7O8KVCbDcIMzMzNzc3fX19f/AG7e9N/l9APxHQb8a8uuGhKMxYAAAAAElFTkSuQmCC"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Five-point star shape.",
+  "minAppVersion": "1.1.1",
+  "category": "Shapes",
+  "shape": "Landscape",
+  "tags": [
+    "star",
+    "shape",
+    "badge",
+    "shape"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

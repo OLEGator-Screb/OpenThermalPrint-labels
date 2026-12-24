@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Lunch box label with menu line, date and a scannable barcode.",
+  "minAppVersion": "1.1.1",
+  "category": "Food",
+  "shape": "Landscape",
+  "tags": [
+    "food",
+    "lunch",
+    "box",
+    "barcode",
+    "meal"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

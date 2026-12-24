@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "name": "QR note · Menu",
+  "design": {
+    "elements": [
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "Scan for menu",
+        "xDots": 24,
+        "yDots": 28,
+        "widthDots": 336,
+        "fontSizeDots": 38,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SANS"
+      },
+      {
+        "id": "qr",
+        "kind": "QR",
+        "text": "https://openthermalprint.example/menu",
+        "xDots": 116,
+        "yDots": 88,
+        "widthDots": 152,
+        "heightDots": 152
+      },
+      {
+        "id": "hint",
+        "kind": "TEXT",
+        "text": "Point your camera",
+        "xDots": 24,
+        "yDots": 252,
+        "widthDots": 336,
+        "fontSizeDots": 22,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      }
+    ]
+  },
+  "assets": []
+}

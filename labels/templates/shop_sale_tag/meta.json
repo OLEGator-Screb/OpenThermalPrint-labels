@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Bold shop sale tag with star icon, large discount and short caption.",
+  "minAppVersion": "1.1.1",
+  "category": "Shop",
+  "shape": "Landscape",
+  "tags": [
+    "shop",
+    "sale",
+    "discount",
+    "star",
+    "price"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

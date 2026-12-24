@@ -1,0 +1,87 @@
+{
+  "schema": 2,
+  "name": "Product label · Wool socks",
+  "design": {
+    "elements": [
+      {
+        "id": "tag",
+        "kind": "IMAGE",
+        "imagePath": "asset:tag",
+        "xDots": 18,
+        "yDots": 16,
+        "widthDots": 56,
+        "heightDots": 56
+      },
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "Wool Socks",
+        "xDots": 86,
+        "yDots": 20,
+        "widthDots": 276,
+        "fontSizeDots": 36,
+        "bold": true,
+        "italic": false,
+        "align": "LEFT",
+        "font": "SANS"
+      },
+      {
+        "id": "details",
+        "kind": "TEXT",
+        "text": "Size 39–42 · Grey",
+        "xDots": 24,
+        "yDots": 78,
+        "widthDots": 336,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": false,
+        "align": "LEFT",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "price",
+        "kind": "TEXT",
+        "text": "899 ₽",
+        "xDots": 24,
+        "yDots": 118,
+        "widthDots": 160,
+        "fontSizeDots": 48,
+        "bold": true,
+        "italic": false,
+        "align": "LEFT",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "barcode",
+        "kind": "BARCODE",
+        "text": "4601234567890",
+        "xDots": 196,
+        "yDots": 120,
+        "widthDots": 164,
+        "heightDots": 60,
+        "barcodeType": "CODE128"
+      },
+      {
+        "id": "origin",
+        "kind": "TEXT",
+        "text": "Made in Russia",
+        "xDots": 24,
+        "yDots": 190,
+        "widthDots": 336,
+        "fontSizeDots": 20,
+        "bold": false,
+        "italic": false,
+        "align": "LEFT",
+        "font": "SANS"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "tag",
+      "fileName": "tag.png",
+      "mimeType": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAIAAAAn5KxJAAABt0lEQVR42u3ZsYrCQBAG4D9HJJhAwEq0srCw8AW0Wi2trKyEFAGxscmr7KMYsFIL0SKthRZpFmMkhViLRa4IiBzmjngqe9xMmeyyHxNmdpMocRzjL8QH/kgQlKAE/W9Q9bFph8OBc348Hp9I0TTNcZxKpXL/dpw9giCoVquvSNtoNEpbNHNG9/s9Y8z3fcMwOp3Os4ie5wkhzudz6ohMudztdkkudV2fTqfx86Lf7wMYDAZpAzIUUxAErVbL931d18fjcbvdlrHqr8pcLmfbdq1Wk7E9XZUALpcL57xer69WK7mgt0oAzWazXC6fTifbtiWC3j5xAI1GY7lcTiYTANvtNooiKaC31TMcDgEIIdbr9Ww2A6Cqqmma70tpWjsIwzDpRIZhzOfzMAwLhcLtRMuypGhPnPOkq7uuyxgrlUqu6ybFrqqqZVmccyn2+mQf73a7jLFrGW02myiKTNPM5/NyHUoURflypVgs0jGPoAQlKEEJSlCCEpSgBCUoQQlKUDnih/f6xWLR6/Xe4PA870GopmkAhBBCiLelLVk0G9RxHADfff1/gTJZ9G4o9L+eoAQlKEF/FZ+ciPwxjDi+bAAAAABJRU5ErkJggg=="
+    }
+  ]
+}

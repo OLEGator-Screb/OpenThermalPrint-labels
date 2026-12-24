@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Flower icon with petals, stem and leaves.",
+  "minAppVersion": "1.1.1",
+  "category": "Icons",
+  "shape": "Landscape",
+  "tags": [
+    "flower",
+    "floral",
+    "nature",
+    "icon",
+    "icon"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

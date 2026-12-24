@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
 """Builds index.json for the label gallery.
 
-Layout (one directory per catalog entry):
+Layout (one directory per catalog entry, nested folders allowed):
 
     filters.json                    optional declared filter values (categories,
                                      sizes, shapes, tags) published in index.json
-    labels/<id>/meta.json           version, author, description, minAppVersion,
+    labels/<folder>/<id>/meta.json  version, author, description, minAppVersion,
                                      optional category, tags, shape, widthDots, heightDots
-    labels/<id>/<file>.otptemplate.json
+    labels/<folder>/<id>/<file>.otptemplate.json
 
-The display name is read from the template file itself (`name` field). The entry id is
-the directory name; the version comes from meta.json.
+Every directory under `labels/` that directly contains `meta.json` is treated as an
+entry, regardless of nesting depth (for example `labels/templates/cafe_cup`,
+`labels/borders/floral_frame`, `labels/icons/cat`). The display name is read from the
+template file itself (`name` field). The entry id is the directory basename and must be
+unique across the whole tree; the version comes from meta.json. `url` and `preview` in
+index.json are paths relative to the repository root, so they include the nested folder.
 
 Declared filters are merged with values found in per-label metadata, so the app can
 refresh its filter menus by downloading index.json without reinstalling the app.
@@ -141,17 +145,27 @@ def collect() -> list[dict]:
     if not LABELS_DIR.is_dir():
         return []
     items: list[dict] = []
-    seen: set[str] = set()
-    for entry_dir in sorted(p for p in LABELS_DIR.iterdir() if p.is_dir()):
-        if entry_dir.name.startswith("."):
+    seen: dict[str, Path] = {}
+    entry_dirs: list[Path] = []
+    for meta_path in LABELS_DIR.rglob("meta.json"):
+        if not meta_path.is_file():
             continue
+        entry_dir = meta_path.parent
+        relative = entry_dir.relative_to(LABELS_DIR)
+        if any(part.startswith(".") for part in relative.parts):
+            continue
+        entry_dirs.append(entry_dir)
+    for entry_dir in sorted(entry_dirs, key=lambda p: p.relative_to(LABELS_DIR).as_posix()):
         entry_id = entry_dir.name
         if entry_id in seen:
-            sys.exit(f"duplicate label entry id '{entry_id}'")
-        seen.add(entry_id)
+            first = seen[entry_id].relative_to(ROOT).as_posix()
+            second = entry_dir.relative_to(ROOT).as_posix()
+            sys.exit(
+                f"duplicate label entry id '{entry_id}' in {first} and {second}; "
+                "entry ids must be unique across the labels tree"
+            )
+        seen[entry_id] = entry_dir
         meta_path = entry_dir / "meta.json"
-        if not meta_path.is_file():
-            sys.exit(f"{entry_dir}: missing meta.json")
         meta = read_json(meta_path)
         if not isinstance(meta, dict):
             sys.exit(f"{meta_path}: expected a JSON object")

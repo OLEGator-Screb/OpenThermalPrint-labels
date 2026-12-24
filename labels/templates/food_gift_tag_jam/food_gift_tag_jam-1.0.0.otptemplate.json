@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "name": "Food gift tag · Jam",
+  "design": {
+    "elements": [
+      {
+        "id": "leaf",
+        "kind": "IMAGE",
+        "imagePath": "asset:leaf_sprout",
+        "xDots": 156,
+        "yDots": 16,
+        "widthDots": 72,
+        "heightDots": 72
+      },
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "Homemade Jam",
+        "xDots": 24,
+        "yDots": 98,
+        "widthDots": 336,
+        "fontSizeDots": 36,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SERIF"
+      },
+      {
+        "id": "flavour",
+        "kind": "TEXT",
+        "text": "Strawberry · 250 g",
+        "xDots": 24,
+        "yDots": 156,
+        "widthDots": 336,
+        "fontSizeDots": 28,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "best_before",
+        "kind": "TEXT",
+        "text": "Best before 12.2026",
+        "xDots": 24,
+        "yDots": 194,
+        "widthDots": 336,
+        "fontSizeDots": 22,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SANS"
+      },
+      {
+        "id": "barcode",
+        "kind": "BARCODE",
+        "text": "2001234567890",
+        "xDots": 72,
+        "yDots": 228,
+        "widthDots": 240,
+        "heightDots": 48,
+        "barcodeType": "CODE128"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "leaf_sprout",
+      "fileName": "leaf_sprout.png",
+      "mimeType": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAAEgAAABICAIAAADajyQQAAAFY0lEQVR42u2beyi7XxzHn43ZDI2phdxDU+6SW/wjJZISS+0PmShyKZR/zCVJbiPyh0QuSVr+IYXIPSQSZuYW5n6bksuesX3/OPX8lm3Pb2M/5vs7n7+e9rzPOZ/XeT7P53zOeRpBoVAgf6MRkb/UIBgEg2AQDIJBMAgGwSAYBINgEMzAzdgAfUJRdHt7++zsTCKRIAhCoVDs7e09PDzodLoOvSgMxk5OTqqrq8PCwkgkklpXAwMDHx4etOzNIMBEIhGLxTI2/vfwGRsb07LPHw5FmUxWVlbW0NCAoij2o5WVVUBAgJubG51OVygUUqm0tbUVCLy9vX9BKJ6fn4eEhGCeUKnUzMzMhYWFt7c3ZZlQKAQCDw8P7Tv/MbD9/X1XV1fgMYFASE9Pv7i4UKusqKgAsqKiIkMHu7y8dHFxwQJvaGhIk1Imkzk6OgLl8vKywYHJ5fKenp6enh65XI6iaGhoKPDVzs5uc3MTp2F/fz9Q+vv76zTiN4Hx+XzgH5/P53K54JpGo+FToSjq7u4OxF1dXTqNqENW3NjYmJqaEolEt7e3EonE2NjY0tLSwcHB19c3PDzc2dkZp61YLAYXKysrPB4PvFe9vb1eXl44rWpra/f29hAEYTKZbDZbt4Sr5QQIhUL8dcbb27uurk4ikahtDmAQBPH09AQXGRkZ+COurq6SyWQgHh4e1jVGtAWbnp7WZprMzc2rqqpeXl40gWFBeHNzgzPc1dWVk5MTELPZ7E8Ev7Zgz8/PJiYmCIKQyeTFxcWdnR2BQDA/P9/R0ZGdnY2lOGBMJnN9fR0HrLy8HGcsiUTi7+8PlG5ubpqiQG/JIzIyEgw2MTGh9pHGx8djrlMoFD6frxaMQqFcXV1pGuX09NTHx0fL7KIfsKamJjAeh8PRpJmYmMBCyMjIqLu7WxUsKSlJU/Px8XEbGxusEJmbm/t0HtYB7PT0FOQPKpV6d3enSXZ/fx8dHQ2cI5FIoGxVBhsYGFBtdX19zeFwCAQC0FhbWy8sLHxlgdFtHUtOTgYDl5SU4MikUmlCQgJQWlpanpycYGBEIvH29lZZfHBwUFhYaGZmhpH7+fnt7u5+ceXUDWx5eRlMqpmZmVgsxk82WIEbFRVVWloKrr28vBQKxcvLy+LiYk1NTUREBJH4zy6eRCIVFxe/vr5+vSTQufJISkoCTsTGxuIrxWKxlZUVEGPBSaPRHBwcjIyMPqwTBAIhMTFRIBDoq9bRGezw8NDc3Bx409zcjC9ua2sDSuVI+2B0Oj03N3dra0u/RdxnasWWlhYsckZHR3GUb29vqltDIpFob28fExPD5XJnZmZkMtl/UZ1+Bkwul6ekpGBJeXJyEkfc19enTFVRUYGi6DeU3Z+s7p+ensLCwoCvZDIZW6/UVui2trYYGI/H+579xCfPFalU6sjISFBQEIIgUqk0NTWVw+E8PDyoKkkkEovF+oHjlK/MyuPjY1xcHNaVjY1Ne3u7aqTNzMx8/xP76kbz/f29srJSeUfj6OhYWVl5dHSEaV5fX01NTcHd+vr63wGG7Z2Cg4M/xIKPj09OTk5nZ+fs7Kyvry/4sbi4+DeBgVQ5ODiIbTc0WVpamkEnD1UDpcPa2trS0lJWVhZ2tPTBnp+ff+tHieDgYBCWIpFoZWVFIBAcHx+vrq7u7u4iCILFpEFnRe0Nq+4NfR2DH/4gGASDYBAMgkEwCAbBIBgEg2AQ7Ks7er38f4zH49XU1MhkMk0CqVQKDgWoVCr2yVzVLCws8vPzCwoKDGUHzWAw9DXTDAZDLy7p58wjLy+vsbFRLpfjaMBd5a9hal4MIjEvL8+AQhEmDwgGwf53YH8A3vZeXeJsyEQAAAAASUVORK5CYII="
+    }
+  ]
+}

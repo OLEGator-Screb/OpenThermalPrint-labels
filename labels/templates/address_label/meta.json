@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Mailing address label with recipient lines inside a dashed rounded frame.",
+  "minAppVersion": "1.1.1",
+  "category": "Retail",
+  "shape": "Landscape",
+  "tags": [
+    "address",
+    "mail",
+    "label",
+    "frame",
+    "shipping"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

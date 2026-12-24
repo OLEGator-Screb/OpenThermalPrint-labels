@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Animal paw print icon with four toes.",
+  "minAppVersion": "1.1.1",
+  "category": "Icons",
+  "shape": "Landscape",
+  "tags": [
+    "paw",
+    "animal",
+    "pet",
+    "icon",
+    "icon"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

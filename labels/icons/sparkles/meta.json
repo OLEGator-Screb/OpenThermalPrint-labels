@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Three four-point sparkle stars.",
+  "minAppVersion": "1.1.1",
+  "category": "Icons",
+  "shape": "Landscape",
+  "tags": [
+    "sparkles",
+    "stars",
+    "celebration",
+    "icon",
+    "icon"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

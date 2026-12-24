@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Rounded frame with flowers in the corners and along the edges. Fits 384-dot paper.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "floral",
+    "flowers",
+    "leaves"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

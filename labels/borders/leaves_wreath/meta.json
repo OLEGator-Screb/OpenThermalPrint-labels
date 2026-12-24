@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Circular wreath of leaves with an empty centre, square 384-dot canvas.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Square",
+  "tags": [
+    "border",
+    "frame",
+    "wreath",
+    "leaves",
+    "nature"
+  ],
+  "widthDots": 384,
+  "heightDots": 384
+}

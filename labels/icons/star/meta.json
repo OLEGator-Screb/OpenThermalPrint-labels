@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Five-point star outline icon.",
+  "minAppVersion": "1.1.1",
+  "category": "Icons",
+  "shape": "Landscape",
+  "tags": [
+    "star",
+    "rating",
+    "icon",
+    "icon"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

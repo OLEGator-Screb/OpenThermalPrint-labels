@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Bold right-pointing arrow shape.",
+  "minAppVersion": "1.1.1",
+  "category": "Shapes",
+  "shape": "Landscape",
+  "tags": [
+    "arrow",
+    "direction",
+    "shape",
+    "shape"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

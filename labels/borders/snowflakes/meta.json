@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Light dashed frame decorated with snowflakes at corners and edges.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "christmas",
+    "winter",
+    "snowflake"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

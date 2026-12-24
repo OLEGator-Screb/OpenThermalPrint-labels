@@ -1,0 +1,86 @@
+{
+  "schema": 2,
+  "name": "Christmas menu card",
+  "design": {
+    "elements": [
+      {
+        "id": "snowflake_left",
+        "kind": "IMAGE",
+        "imagePath": "asset:snowflake",
+        "xDots": 24,
+        "yDots": 216,
+        "widthDots": 52,
+        "heightDots": 52
+      },
+      {
+        "id": "snowflake_right",
+        "kind": "IMAGE",
+        "imagePath": "asset:snowflake",
+        "xDots": 304,
+        "yDots": 216,
+        "widthDots": 52,
+        "heightDots": 52
+      },
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "Christmas Dinner",
+        "xDots": 12,
+        "yDots": 34,
+        "widthDots": 360,
+        "fontSizeDots": 35,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SERIF"
+      },
+      {
+        "id": "dishes1",
+        "kind": "TEXT",
+        "text": "Roast turkey · mashed potatoes",
+        "xDots": 24,
+        "yDots": 104,
+        "widthDots": 336,
+        "fontSizeDots": 23,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "dishes2",
+        "kind": "TEXT",
+        "text": "Mulled wine · gingerbread",
+        "xDots": 24,
+        "yDots": 138,
+        "widthDots": 336,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "date",
+        "kind": "TEXT",
+        "text": "25 December · 18:00",
+        "xDots": 24,
+        "yDots": 188,
+        "widthDots": 336,
+        "fontSizeDots": 28,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SANS"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "snowflake",
+      "fileName": "snowflake.png",
+      "mimeType": "image/png",
+      "base64": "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"
+    }
+  ]
+}

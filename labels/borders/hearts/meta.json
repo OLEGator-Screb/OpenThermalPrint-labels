@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Rounded frame decorated with hearts at the corners and side centres.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "hearts",
+    "love",
+    "celebration"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

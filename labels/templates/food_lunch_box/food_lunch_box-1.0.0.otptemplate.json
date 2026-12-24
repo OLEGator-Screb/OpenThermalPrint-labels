@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "name": "Lunch box label",
+  "design": {
+    "elements": [
+      {
+        "id": "leaf",
+        "kind": "IMAGE",
+        "imagePath": "asset:leaf_sprout",
+        "xDots": 20,
+        "yDots": 16,
+        "widthDots": 52,
+        "heightDots": 52
+      },
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "Lunch Box",
+        "xDots": 84,
+        "yDots": 22,
+        "widthDots": 276,
+        "fontSizeDots": 38,
+        "bold": true,
+        "italic": false,
+        "align": "LEFT",
+        "font": "SANS"
+      },
+      {
+        "id": "menu",
+        "kind": "TEXT",
+        "text": "Sandwich · salad · juice",
+        "xDots": 24,
+        "yDots": 80,
+        "widthDots": 336,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": false,
+        "align": "LEFT",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "date",
+        "kind": "TEXT",
+        "text": "Mon 24.12",
+        "xDots": 24,
+        "yDots": 114,
+        "widthDots": 336,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": false,
+        "align": "LEFT",
+        "font": "SANS"
+      },
+      {
+        "id": "barcode",
+        "kind": "BARCODE",
+        "text": "LB-2412-007",
+        "xDots": 80,
+        "yDots": 156,
+        "widthDots": 224,
+        "heightDots": 52,
+        "barcodeType": "CODE39"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "leaf_sprout",
+      "fileName": "leaf_sprout.png",
+      "mimeType": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAADQAAAA0CAIAAABKGoy8AAADp0lEQVR42u2YTUgqURTHz/iRaI0VWrMQo03kooxggqhNiYsg3LRpUSAlCKFCLYOYVVHNok0tIwjcRDsX4qLogxDMgihCw0UQgWZqRVpRzsxbXBhixqf24St4c5aec+/8vOf+zz33YhzHwW81Gfxik+AkOAlOgpPgJLjCpvhnX2JZ9vLyMpFIMAzT2NhoMBhwHC8xhquwMQyztbVlt9tra2sFnzaZTC8vL0XGVhYuHA63t7fzNBqNprW1ta2trb6+HgBUKlUul/sBOJZlKYpSKBQAoNPpPB5PKBTK5/PIu7y8DABWq7X4JJWCm5qaQqtlt9szmYzAa7FYAGBpaenfwUUikUgkwnEcRVEAIJPJ1tfXxWGHh4cAUFVVdXV19T1wLMsWD3h7e8NxHMfxYDAol8sxDFtdXS0YabPZAMDhcJT8KBQXmsvlMpvNBEFgGCaXy41G4+Dg4Nra2sPDgyA4l8uhPJrNZgAYHx8vOKfX6wUAhUIRi8W+BHd3d4dhWMECpFarXS7Xe0QeDgAaGhpSqZR4wouLC61WCwBzc3PlpKtEWjs7OwFgYWHh9vY2kUiEQiGaptHaAIDRaAwEAmK4xcVF8VTRaNRgMACAxWJhGOYb4KanpwFgZGRE8Pv+/r7JZEIJ2tzcfA+nVCrj8bggfnt7myAIAOjo6Egmk2Vu9BJwSFkqler6+lrgen5+djgciMbn8/FwNpvtfVgymZyYmEDbgyTJdDpdvvxLqxXVpMnJyYISdjqdAKDVamOxGIKjaZrjuNfX14ODA6fTqVarUVnxeDzZbPZDtak03M7ODipLR0dHYm8+n+/p6QGAoaEhBNfb29vX11ddXc1vwe7u7r29vU8UzrLq3PDwMAC0tLQ8Pj6KvWdnZ0qlUqxogiBGR0eDweCnq3pZcPf3983NzQDQ399fkM/tdvNMNE17vd7z8/OvHznlnhDhcLiurg5l7ebmRuA9PT3l4Yo3GhWB4zju+PhYr9cDgF6v39jYEHi7urp+Eg4d7SRJIgiSJL1eL98tzszM/DAcOuBnZ2d5MWo0GqvVSlHU2NjYz8Mhy2Qy8/PzTU1NYpEWVMznDPvi42E0Gt3d3T05OYnH4z6fD62cRqP5ljvRV+F4e3p6Qrn+RjjpUi3BSXASnAQnwf0PL5upVMrtdqfTafHDJX81lMmE/1mn062srKBe9QP20TbG7/d/bhn8fn/FWyaO4wKBQDab/dCompqagYGBv728VLxlktT6m+wPAVqhAtXeU14AAAAASUVORK5CYII="
+    }
+  ]
+}

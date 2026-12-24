@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Price tag shape with a hole.",
+  "minAppVersion": "1.1.1",
+  "category": "Shapes",
+  "shape": "Landscape",
+  "tags": [
+    "tag",
+    "price",
+    "shape",
+    "shape"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

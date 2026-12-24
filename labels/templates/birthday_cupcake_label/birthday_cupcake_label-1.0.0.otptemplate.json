@@ -1,0 +1,79 @@
+{
+  "schema": 2,
+  "name": "Birthday cupcake label",
+  "design": {
+    "elements": [
+      {
+        "id": "bow",
+        "kind": "IMAGE",
+        "imagePath": "asset:bow",
+        "xDots": 20,
+        "yDots": 18,
+        "widthDots": 60,
+        "heightDots": 60
+      },
+      {
+        "id": "heart",
+        "kind": "IMAGE",
+        "imagePath": "asset:heart",
+        "xDots": 320,
+        "yDots": 160,
+        "widthDots": 44,
+        "heightDots": 44
+      },
+      {
+        "id": "title",
+        "kind": "TEXT",
+        "text": "Happy Birthday!",
+        "xDots": 84,
+        "yDots": 28,
+        "widthDots": 280,
+        "fontSizeDots": 30,
+        "bold": true,
+        "italic": false,
+        "align": "CENTER",
+        "font": "SERIF"
+      },
+      {
+        "id": "item",
+        "kind": "TEXT",
+        "text": "Chocolate cupcake",
+        "xDots": 24,
+        "yDots": 96,
+        "widthDots": 336,
+        "fontSizeDots": 28,
+        "bold": false,
+        "italic": false,
+        "align": "CENTER",
+        "font": "CONDENSED"
+      },
+      {
+        "id": "note",
+        "kind": "TEXT",
+        "text": "Made with love",
+        "xDots": 24,
+        "yDots": 146,
+        "widthDots": 336,
+        "fontSizeDots": 24,
+        "bold": false,
+        "italic": true,
+        "align": "CENTER",
+        "font": "SANS"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "bow",
+      "fileName": "bow.png",
+      "mimeType": "image/png",
+      "base64": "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"
+    },
+    {
+      "id": "heart",
+      "fileName": "heart.png",
+      "mimeType": "image/png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAIAAACR5s1WAAAEVUlEQVR42u2YzUsyaxjGrxnNpi8o+zJcFNnqVaHQXCRRFkRuilIocyO1S2wbWEltok3QIqhoE9Wmor/AKOiDonW26WuhllKQo1nqWPMu5Hg6lTraK+dw6FrO3Pftz2ee576vGYJlWfzbIvEf0A/EX+KnjAgEAvf39xRFlZWVCQQCjnUjkcjDw0MoFCovLy8qKkoRzSbQxcWFxWKRSCTxSIqiWltbFxcXA4FAoqxAILCwsNDS0kJRVDyxrq5uZGTk8vIyUdYXEAzDWK1WHo8HoLi4WKvVmkwmg8FQX19PkiQAkUi0vr7+OXF1dbWyshIASZINDQ0Gg8FkMmm12uLiYgA8Hm9sbIxhmNQQ0Wi0p6cHgEQi2dzcjEaj7++63e7x8fH8/HwAQ0NDkUgkdj0cDptMJgAFBQU2m+329vZDzY2NjdraWgA6ne5DzS8grFYrgLa2NpqmE63e9fW1QqEAoNfro9EowzC9vb0AlErlzc1NoiyapjUaDYCJiYlkEFdXV7m5uTU1NX6/n02qYDDY0tICwGq1jo6OAtBoNM/Pz8mzaJqurq6mKOoD6z8gbDYbgNXVVZaDfD6fRCIhSZIgiLq6Op/PxyVrZWUFwOTkZEIIhUJBUVSSzf9B+/v7BEEQBHF4eMgxhabp3NxcpVKZEKKkpEQul7PpaGpqampqKq0UqVQqFAq/hmAYhiAIjUbDZlkajYYgiPdn9e+2zefzKYp6enrKdpP2+/15eXl8Pv/r2VFRUeHxeLIN4fF4KioqEg6wX79+OZ1Ol8uVPQK32+12u2UyWUKI9vZ2AHt7e9mDsNvt8R/6eoCdnZ0B6OzszN6u7OjoAOBwOJK17ebmZoIgzs/Ps0HgcDgIgmhtbU0xO7a2tgAMDg5mAyI25La3t1NAMAwjlUpJkjw9Pf2zBCcnJyRJymSy1FM03owVCsXn6Iz1+vqqUqkA7O7ucjI1LMsajUYAMzMzfwpienoagNFo5OqsWJb1er1isZjP5+/t7X2fYHd3l8fjicVir9ebBgTLssfHxwKBoLKy0uVyfYfg7u6uqqoqJyfn4OAgDY8Z1+zsLIDGxsaUHifJ4I55sLm5uSRhySDe3t5ih6qtrS0UCqVL8PLyEvNzQ0NDySOR/HY0GtXr9QC6urq+NMpJEnU6HYDu7u6UieD+hwwGQ9xeJ1c4HO7r64vNCC5LCC5F/X5/U1MTAK1WGwwGU3rgzs5OAGq1muNmAsflDQaDWq0WgEqlenh4SBT2+PioVqtja8Ddq4L7Yw6Hw/39/QDkcrnT6fwc4HQ65XI5gIGBAY4PLm2IWPcdHh6OvQkeHR29v3V4eCgSiQBYLJbX19e0yiKD07+0tJSTkyMQCJaXl2NX1tbWKIri8XiZdXpk1oXsdrtQKARgNpvNZjOA0tLSnZ2dzKplCMGy7OXlZdwqymSyq6urjEsR3/lwFggELBYLgPn5+cLCwozrfAvi58PZD8T/GuI3GsyZg1e7DZUAAAAASUVORK5CYII="
+    }
+  ]
+}

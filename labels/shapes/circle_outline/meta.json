@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Simple circle outline.",
+  "minAppVersion": "1.1.1",
+  "category": "Shapes",
+  "shape": "Landscape",
+  "tags": [
+    "circle",
+    "shape",
+    "round",
+    "shape"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

@@ -1,12 +1,26 @@
 {
   "categories": [
+    "Christmas",
+    "Celebrations",
+    "Shop",
+    "Food",
+    "Retail",
     "Drinks",
-    "Retail"
+    "Borders",
+    "Icons",
+    "Shapes"
   ],
   "shapes": [
-    "Landscape"
+    "Landscape",
+    "Portrait",
+    "Square"
   ],
   "sizes": [
+    {
+      "widthDots": 384,
+      "heightDots": 162,
+      "label": "48 × 20 mm"
+    },
     {
       "widthDots": 384,
       "heightDots": 224,
@@ -14,16 +28,69 @@
     },
     {
       "widthDots": 384,
-      "heightDots": 162,
-      "label": "48 × 20 mm"
+      "heightDots": 288,
+      "label": "48 × 36 mm"
+    },
+    {
+      "widthDots": 288,
+      "heightDots": 384,
+      "label": "36 × 48 mm"
+    },
+    {
+      "widthDots": 384,
+      "heightDots": 384,
+      "label": "48 × 48 mm"
     }
   ],
   "tags": [
     "cafe",
     "coffee",
     "cup",
+    "drink",
     "price",
     "retail",
-    "sale"
+    "sale",
+    "shop",
+    "product",
+    "discount",
+    "christmas",
+    "holiday",
+    "winter",
+    "snowflake",
+    "snowman",
+    "gift",
+    "tag",
+    "new-year",
+    "party",
+    "invitation",
+    "celebration",
+    "birthday",
+    "sparkles",
+    "heart",
+    "bow",
+    "food",
+    "jam",
+    "lunch",
+    "menu",
+    "barcode",
+    "qr",
+    "note",
+    "address",
+    "label",
+    "border",
+    "frame",
+    "icon",
+    "shape",
+    "star",
+    "floral",
+    "wreath",
+    "leaf",
+    "dots",
+    "ribbon",
+    "badge",
+    "arrow",
+    "cloud",
+    "cat",
+    "paw"
   ]
 }

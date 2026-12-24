@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Christmas dinner menu card with snowflake accents, dishes and date line.",
+  "minAppVersion": "1.1.1",
+  "category": "Christmas",
+  "shape": "Landscape",
+  "tags": [
+    "christmas",
+    "menu",
+    "dinner",
+    "holiday",
+    "snowflake"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

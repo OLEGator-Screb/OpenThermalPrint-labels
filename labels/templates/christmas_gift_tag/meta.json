@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Portrait Christmas gift tag with a snowflake, To/From lines and a holiday greeting.",
+  "minAppVersion": "1.1.1",
+  "category": "Christmas",
+  "shape": "Portrait",
+  "tags": [
+    "christmas",
+    "gift",
+    "tag",
+    "snowflake",
+    "holiday"
+  ],
+  "widthDots": 288,
+  "heightDots": 384
+}

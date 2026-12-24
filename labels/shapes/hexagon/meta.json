@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Regular hexagon outline.",
+  "minAppVersion": "1.1.1",
+  "category": "Shapes",
+  "shape": "Landscape",
+  "tags": [
+    "hexagon",
+    "shape",
+    "geometric",
+    "shape"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

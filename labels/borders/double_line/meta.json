@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Thin double-line rectangular frame with a bold outer and light inner line.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "double",
+    "simple",
+    "classic"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

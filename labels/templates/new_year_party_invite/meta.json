@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "New Year party invitation with sparkles, event details and a QR link.",
+  "minAppVersion": "1.1.1",
+  "category": "Celebrations",
+  "shape": "Landscape",
+  "tags": [
+    "new-year",
+    "party",
+    "invitation",
+    "sparkles",
+    "qr"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

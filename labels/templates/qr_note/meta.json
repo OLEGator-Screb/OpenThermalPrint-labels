@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Small table note with a title, a QR code and a short hint line.",
+  "minAppVersion": "1.1.1",
+  "category": "Retail",
+  "shape": "Landscape",
+  "tags": [
+    "qr",
+    "note",
+    "menu",
+    "link",
+    "retail"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

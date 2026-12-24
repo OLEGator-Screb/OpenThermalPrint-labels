@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Decorative curved corner ornaments with a classic elegant look.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "ornate",
+    "classic",
+    "corners"
+  ],
+  "widthDots": 384,
+  "heightDots": 288
+}

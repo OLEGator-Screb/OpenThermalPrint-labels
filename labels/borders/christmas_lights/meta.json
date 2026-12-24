@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Wavy fairy-light garlands across the top and bottom edges for Christmas labels.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "christmas",
+    "lights",
+    "holiday"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

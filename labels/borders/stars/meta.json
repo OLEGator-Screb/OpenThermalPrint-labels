@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Rounded frame decorated with five-point stars around the edges.",
+  "minAppVersion": "1.1.1",
+  "category": "Borders",
+  "shape": "Landscape",
+  "tags": [
+    "border",
+    "frame",
+    "stars",
+    "celebration",
+    "party"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

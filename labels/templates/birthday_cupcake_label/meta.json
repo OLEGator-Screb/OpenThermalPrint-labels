@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "author": "OpenThermalPrint",
+  "description": "Birthday cupcake sticker with bow, heart and a cheerful greeting.",
+  "minAppVersion": "1.1.1",
+  "category": "Celebrations",
+  "shape": "Landscape",
+  "tags": [
+    "birthday",
+    "celebration",
+    "cupcake",
+    "bow",
+    "heart"
+  ],
+  "widthDots": 384,
+  "heightDots": 224
+}

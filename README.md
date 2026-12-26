@@ -80,18 +80,12 @@ template. No code is executed.
 
 ## Local development
 
-```bash
-python3 -m http.server 8001 --bind 0.0.0.0
-```
-
 The app uses this repository's raw GitHub URL as its default label catalog source:
 `https://raw.githubusercontent.com/OLEGator-Screb/OpenThermalPrint-labels/main/`.
 Both debug and release builds can combine several label sources, edited in
-**Settings → Catalog sources → Labels catalog sources**. To test local changes, add
-`http://10.0.2.2:8001/` (Android emulator → host) or `http://127.0.0.1:8001/` with
-`adb reverse tcp:8001 tcp:8001` as an additional source. Debug builds allow cleartext
-HTTP; release builds require HTTPS. Sources are merged in order, so the first source wins
-duplicate label ids.
+**Settings → Catalog sources → Labels catalog sources**. For local development, add the
+local HTTP source there; debug builds allow cleartext HTTP, while release builds require
+HTTPS. Sources are merged in order, so the first source wins duplicate label ids.
 
 ## Index format (schema 1)
 
